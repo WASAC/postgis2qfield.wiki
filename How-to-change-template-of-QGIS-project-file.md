@@ -1,5 +1,3 @@
-# How to change template of QGIS project file
-
 ## 1. Structure of Project folder
 
 Template of QGIS project is managed under `template` folder. Python script will copy QGIS project from `template` folder and create completed package each district.
