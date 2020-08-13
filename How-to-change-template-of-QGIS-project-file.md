@@ -37,6 +37,9 @@ git pull origin master
 ## 3. Generate QField package by using the latest source code
 
 Before generating it, please make sure your database settings are correct on `run_postgis2qfield.bat` or `run_postgis2qfield.sh`.
+```
+python postgis2qfield.py -d your_database -H localhost -p 5432 -u postgres -w your_password
+```
 
 Then, double-click `run_postgis2qfield.bat` file as usual to generate QField packages.
 
