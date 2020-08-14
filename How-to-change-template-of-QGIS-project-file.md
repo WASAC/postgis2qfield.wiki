@@ -79,6 +79,15 @@ git commit -m "{your comment}"
 - {new branch name}: please decide a simple branch name. eg, `add-industrial-layer` if we add new layer of industrial
 - {your comment}: please describe briefly what you changed. eg, `added new industrial layer in QGIS project template`
 
+the below is example.
+```bash
+$ git checkout -b add-industrial
+Switched to a new branch 'add-industrial'
+$ git add .
+$ git commit -m "added industiral, enable show counts for institution, added solar pump into waterfacilities. fixed bug for geopandas."
+ 30 files changed, 53272 insertions(+), 51248 deletions(-)
+```
+
 ## 8. Push you changes to Github repository
 Once you committed your changed in new branch, you can push it to Github repository now.
 
@@ -86,11 +95,58 @@ Once you committed your changed in new branch, you can push it to Github reposit
 git push origin {new branch name}
 ```
 
+the below is example.
+
+```
+$ git push origin add-industrial
+Enumerating objects: 37, done.
+Counting objects: 100% (37/37), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (31/31), done.
+Writing objects: 100% (31/31), 145.75 KiB | 561.00 KiB/s, done.
+Total 31 (delta 20), reused 0 (delta 0)
+remote: Resolving deltas: 100% (20/20), completed with 5 local objects.
+remote: 
+remote: Create a pull request for 'add-industrial' on GitHub by visiting:
+remote:      https://github.com/WASAC/postgis2qfield/pull/new/add-industrial
+remote: 
+To github.com:WASAC/postgis2qfield.git
+ * [new branch]      add-industrial -> add-industrial
+```
+
 ## 9. Make pull request to `master` branch
 
+- open [pull request](https://github.com/WASAC/postgis2qfield/pulls) of `postgis2qfield`.
+- click `New pull request`
+- select `master` as base and `{new branch}` as compare.
+- you can see the difference between master and {new branch}, if it is okay to merge, click `Create pull request`.
+![image](https://user-images.githubusercontent.com/2639701/90299048-7c1b9380-decf-11ea-8d92-823668ee7d51.png)
+- write details what you changed in the source code, so reviewers can know details. Pull request should includes:
+  - describe shortly your changes in title
+  - describe details what you changed.
+  - put `Reviewers` and `Assignees` if necessary.
+  - put `labels` as much as possible. for instance, like `bug` or `enhancement`
+![image](https://user-images.githubusercontent.com/2639701/90299323-9d30b400-ded0-11ea-8afe-42c0b5ff1cbf.png)
+- Now, click `Create pull request`.
+- After opening pull request, please also link related issues to your pull request.
+![image](https://user-images.githubusercontent.com/2639701/90299442-0f08fd80-ded1-11ea-90f0-dda4336ce0b0.png)
+- Then, please text me (Jin IGARASHI) for reviewing your pull request. I will check it and correct it if your changes have problems.
+
 ## 10. Merge pull request after reviewing
+After reviewing your pull request, I will merge it into master branch.
+![image](https://user-images.githubusercontent.com/2639701/90299564-7921a280-ded1-11ea-88f5-6b407dc90251.png)
+
+Related issues will be automatically closed after merging.
+![image](https://user-images.githubusercontent.com/2639701/90299614-acfcc800-ded1-11ea-85cc-d11124fb40f9.png)
 
 ## 11. Download the merged source code to you computer
+Now, you can download the latest source code and generate QField geopackages!
 
+```
+cd postgis2qfield
+git pull origin master
+```
+
+launch `run_postgis2qfield.bat` to generate! Please make sure your database settings inside bat file!
 
 DONE!!
