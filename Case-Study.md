@@ -26,8 +26,16 @@ In order to distribute and updating the data, we developed a python script [post
 Why didn't we use `QFieldSync` plugin for this purpose? Although QField has a nice QFieldSync plugin for linking between PostGIS and Geopackage, we didn't select QFieldSync. Because QFieldSync plugin only can create a Geopackage only, so size of data will become so large, it makes QField's performance slow. After separating PostGIS data into 27 geopackages by `postgis2qfield`, the performance of QField is better now.
 
 ## Data sharing via vectortiles
+Since July 2020, we started to distribute our water supply systems' data via vectortiles as open data. Although Rwanda's internet situation is being improved, some rural area still have problems of internet. In such as poor internet situation, WMS or WFS data distribution will not work well. Vectortiles can provide light and fast distribution of map data. We will not talk about our vectortiles here. Please have a look our following website on Github. If you are fascinated by how to share the result of data collection, please also see this [instruction](https://github.com/watergis/awesome-vector-tiles).
+- [Water Supply Map for WASAC RWSS](https://rural.water-gis.com): Our WebGIS website. You can see the data which was collected by QField.
+- [vt](https://github.com/WASAC/vt): This is actual repository where we stored vectortiles on GitHub Pages.
+
+## Acknowledgement
+We thank all of district water and sanitation support engineers to conduct their data collection work. Additionally, we want to thank the developers of QField and QGIS for offering fantastic open source software. It is great that, due to free software, such projects can be implemented by an organization of water sector in developing countries.
 
 ## About WASAC
-WASAC has 2 main departments for urban water supply and rural water supply. We are using QField for rural water management. The role of RWSS department is to support local government to operate and maintain their owned water supply systems in rural area. The district normally make contract with private operators to operate their system. Nowadays, these data collected and maintained by RWSS department are being used by more than 30 private operators in 27 districts. Total number of water supply systems in the database is 1,100+.
+`WASAC` has 2 main departments for urban water(UWSS) and rural water(RWSS). We are using QField in RWSS. The role of RWSS department is to support local government to operate and maintain their owned water supply systems in rural area. Nowadays, these data collected and maintained by RWSS department are being used by more than 30 private operators in 27 districts. Total number of water supply systems in the database is 1,100+.
 
 ![image](https://user-images.githubusercontent.com/2639701/91624847-8fedec00-e9dd-11ea-8c6c-f23ebbe7995f.png)
+
+Also, one of our colleagues presented WASAC's activity in FOSS4G 2019 Bucharest. Although some of system were little bit changed now, you can also see [video](https://media.ccc.de/v/bucharest-30-case-study-of-data-collection-data-sharing-for-rural-water-supply-management-in-rwanda) if you are interested.
