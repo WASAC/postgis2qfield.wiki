@@ -1,4 +1,4 @@
-# Collecting and updating rural water supply network by QGIS/QField for O&M work of water systems in Rwanda
+# Data collection of rural water supply network by QGIS/QField for O&M work of water systems in Rwanda
 By Rural Water and Sanitation Services Department(RWSS), Water and Sanitation Corporation ([WASAC](https://wasac.rw)), Rwanda
 
 ## Goal
