@@ -144,6 +144,7 @@ Now, you can download the latest source code and generate QField geopackages!
 
 ```
 cd postgis2qfield
+git checkout master
 git pull origin master
 ```
 
